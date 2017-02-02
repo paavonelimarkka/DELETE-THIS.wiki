@@ -3,9 +3,7 @@ TTOS0100 Kurssin harjoitustyö HT0
 
 Tämä on harjoitustyön etusivu
 
-
-
-# XXXX-palvelun vaatimusmäärittely
+# Testi-palvelun vaatimusmäärittely
 
 💩
 
