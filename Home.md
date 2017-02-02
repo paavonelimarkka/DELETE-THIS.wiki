@@ -1,8 +1,3 @@
-Welcome to the DELETE-THIS wiki!
-TTOS0100 Kurssin harjoitustyö HT0
-
-Tämä on harjoitustyön etusivu
-
 # Testi-palvelun vaatimusmäärittely
 
 💩
