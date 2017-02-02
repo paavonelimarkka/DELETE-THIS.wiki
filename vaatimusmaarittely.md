@@ -2,9 +2,15 @@
 
 ## Johdatus
 
+Lits läts
+
 ### Palvelukuvaus
 
+Opinnäytetyön arviointisovellus
+
 ### Vaatimusmäärittelytyön tilaaja
+
+Karo
 
 ### Vaatimusmäärittelyn toimittaja
 
