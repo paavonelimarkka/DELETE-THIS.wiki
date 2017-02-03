@@ -1,1 +1,5 @@
-</html>
+<style>
+ p {
+   color: red;
+}
+</style>
