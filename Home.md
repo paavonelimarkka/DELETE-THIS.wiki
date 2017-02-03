@@ -1,6 +1,6 @@
 # Testi-palvelun vaatimusmäärittely
 
-![](http://www.ahven.net/opetusmateriaali/talouskalalajit/kalat/kuvat/ahven.gif)
+<img src="http://www.ahven.net/opetusmateriaali/talouskalalajit/kalat/kuvat/ahven.gif" width="400px" />
 
 ### Tiedot
 
