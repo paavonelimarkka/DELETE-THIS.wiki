@@ -1,9 +1,5 @@
-<style>
- p {
-   color: red;
-}
-</style>
 
-<p>
+
+<strong><p>
 fdsgfdshrs
-</p>
+</p></strong>
