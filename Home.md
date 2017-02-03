@@ -1,6 +1,6 @@
 # Testi-palvelun vaatimusmäärittely
 
-💩
+![](http://www.ahven.net/opetusmateriaali/talouskalalajit/kalat/kuvat/ahven.gif)
 
 ### Tiedot
 
